@@ -1,0 +1,42 @@
+{
+  "name": "newbizok-calculators",
+  "version": "1.0.0",
+  "description": "Dependency-free JavaScript loan, debt, refinance, auto-loan and PMI math behind the free calculators at tools.newbizok.com",
+  "type": "module",
+  "main": "index.js",
+  "exports": {
+    ".": "./index.js"
+  },
+  "files": [
+    "index.js",
+    "amortization.js",
+    "refinance.js",
+    "autoLoan.js",
+    "debtPayoff.js",
+    "pmi.js",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test"
+  },
+  "keywords": [
+    "mortgage",
+    "amortization",
+    "loan",
+    "debt-snowball",
+    "debt-avalanche",
+    "refinance",
+    "auto-loan",
+    "pmi",
+    "finance",
+    "calculator"
+  ],
+  "license": "MIT",
+  "author": "eunopapa (Newbizok)",
+  "homepage": "https://tools.newbizok.com/en/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/eunopapa/newbizok-calculators.git"
+  }
+}
